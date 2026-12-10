@@ -1,0 +1,12 @@
+{
+  "name": "module4-examples",
+  "version": "1.0.0",
+  "description": "Module 4 Node.js examples",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "hello": "node hello.js",
+    "sync-async": "node syncVsAsync.js"
+  },
+  "private": true
+}
